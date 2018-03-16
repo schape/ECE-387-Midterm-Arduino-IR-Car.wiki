@@ -4,13 +4,13 @@ Welcome to the ECE-387-Midterm-Arduino-IR-Car wiki!
 I used the HC-05 bluetooth module!
 It communicates through serial communication.
 
-((*Pin Out for HC-05:*))
-**VCC** - Connects to a 3.3V source
-**GND** - Connects to ground
-**STATE** - Changes state between slave and master
-**EN** - Enables the module if high, else the module is off
-**Rx** - Receives signal
-**Tx** - Transmits signal
+= Pin Out for HC-05:
+*VCC* - Connects to a 3.3V source
+*GND* - Connects to ground
+*STATE* - Changes state between slave and master
+*EN* - Enables the module if high, else the module is off
+*Rx* - Receives signal
+*Tx* - Transmits signal
 
 **# Setup**
 I used the UCTRONICS Robot Car kit to build a car with two DC motors with wheels and a castor wheel in the back.
