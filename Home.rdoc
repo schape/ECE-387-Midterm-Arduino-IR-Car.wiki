@@ -1,6 +1,6 @@
 Welcome to the ECE-387-Midterm-Arduino-IR-Car wiki!
 
-My Chip
+= ((*My Chip*))
 I used the HC-05 bluetooth module!
 It communicates through serial communication.
 
