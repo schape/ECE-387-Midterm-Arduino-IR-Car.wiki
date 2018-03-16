@@ -2,21 +2,39 @@ Welcome to the ECE-387-Midterm-Arduino-IR-Car wiki!
 
 = My Chip
 I used the HC-05 bluetooth module!
-It communicates through serial communication.
+It uses SPP to communicate via wireless serial communication.
+It has a 2.4GHz radio transceiver with CMOS.
+It has an integrated antenna.
+It can switch between master and slave mode with the default being slave mode which is what I used.
 
 = Pin Out for HC-05:
 *VCC* - Connects to a 3.3V source
+
 *GND* - Connects to ground
+
 *STATE* - Changes state between slave and master
+
 *EN* - Enables the module if high, else the module is off
+
 *Rx* - Receives signal
+
 *Tx* - Transmits signal
 
-**# Setup**
+= Setup
 I used the UCTRONICS Robot Car kit to build a car with two DC motors with wheels and a castor wheel in the back.
 The motors were controlled by a motor shield that fit on top of an Arduino connected to a four AA battery pack for power. 
-The HC-05 module fit into the motor shield connecting its pins as follows:
+The HC-05 module fit into the motor shield connecting its pins 
 Tx from module to Rx of Arduino, Rx from chip to Tx of Arduino.
 The motor shield also had an IR sensor on it.  
 
-**# **
+= Problems
+I used the code provided through the kit (https://github.com/UCTRONICS/Smart-Robot-Car-Arduino/tree/master/UCTRONICS_Smart_Robot_Car) and moved the code around to where it would work with bluetooth alone (in theory).  However, when I tried to get the HC-05 to connect with my computer it wouldn't show up, but when it eventually did it would only say it was connected for a few minutes and disappear. I researched the problem and saw that the chip only works with Android products.  In an attempt to fix this issue I borrowed my roommates Lenovo laptop and got the HC-05 to pair with the PC, however, a new problem arose as the application provided to control the car through that bluetooth connection would not work on the PC.  I downloaded several emulators in an attempt to get them to work, but the app would always freeze trying to turn on bluetooth. I tried to get the app to get past this on two different computers without luck.
+I then decided to go ahead and see if the car would work with an IR remote controller and edited the code to use the IR controller from the provided code. I finally was able to get that working.  
+
+= Added Value
+I have basically no added value to the demo code although after learning how the code worked I added spin right and left functions that spun the car 360°.
+
+= References
+(https://www.itead.cc/serial-port-bluetooth-module-master-slave-hc-05.html)
+(ftp://imall.iteadstudio.com/Modules/IM120723009/DS_IM120723009.pdf)
+(https://github.com/UCTRONICS/Smart-Robot-Car-Arduino/tree/master/UCTRONICS_Smart_Robot_Car)
